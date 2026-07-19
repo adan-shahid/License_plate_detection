@@ -14,7 +14,7 @@ class LicensePlateDetection(Dataset):
         return len(self.ds)
 
     def __getitem__(self, idx):
-        item = self.ds[idx]
+        item = self.ds[int(idx)]
         image = item['image'].convert('RGB')
         objects = item['objects']
 
