@@ -10,3 +10,5 @@ RESULTS_DIR = MEDIA_ROOT / "results"
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
+CONF_THRESHOLD = 0.6
+
